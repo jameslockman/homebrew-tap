@@ -1,6 +1,6 @@
 cask "griffin-powermate-agent" do
-  version "1.0.22"
-  sha256 "cf60e2240c59536f1a2e2f35f06517099fe7f1da5cc577e72d987a2c4797cb03"
+  version "1.0.23"
+  sha256 "e5356ebe0b1e0c87673a57015435fbe367aef67c5c5079b8a8b551667a887078"
 
   url "https://github.com/jameslockman/Griffin-PowerMate-Driver/releases/download/#{version}/PowerMateAgent-#{version}.dmg"
   name "PowerMate Agent"
